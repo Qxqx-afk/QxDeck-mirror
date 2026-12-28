@@ -1,0 +1,8 @@
+# Python dependencies for the built-in speech workflows. Versions are in python.constraints.txt.
+accelerate
+huggingface-hub
+librosa
+numpy
+safetensors
+soundfile
+tqdm
